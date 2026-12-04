@@ -1,1 +1,1 @@
-<a class="menu-item" href="#{{ include.label | downcase }}" data-target="{{ include.label | downcase }}" data-status="{{ include.status }}"><span><u>{{ include.label | slice: 0 }}</u>{{ include.label | slice: 1, include.label.size }}</span></a>
+<a class="menu-item" href="{{ '/' | relative_url }}#{{ include.label | downcase | escape }}" data-status="{{ include.status | escape }}"><span><u>{{ include.label | slice: 0 | escape }}</u>{{ include.label | slice: 1, include.label.size | escape }}</span></a>

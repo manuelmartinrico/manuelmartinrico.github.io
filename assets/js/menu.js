@@ -1,15 +1,22 @@
-// Menu: mark the chosen item, move the "focus rectangle" to its section and
-// report it in the status bar. Without JavaScript the links still jump to the section.
+// Menu: mark the item whose section is in the address and report it in the status bar.
+// The section highlight itself is CSS (:target), so it also works without JavaScript.
 (function () {
   var items = document.querySelectorAll('.menu-item');
   var status = document.getElementById('status');
-  items.forEach(function (item) {
-    item.addEventListener('click', function () {
-      items.forEach(function (other) { other.removeAttribute('aria-current'); });
-      document.querySelectorAll('.is-selected').forEach(function (el) { el.classList.remove('is-selected'); });
-      item.setAttribute('aria-current', 'true');
-      document.getElementById(item.dataset.target).classList.add('is-selected');
-      status.textContent = item.dataset.status;
+  var ready = status.textContent;
+  function sync() {
+    var text = ready;
+    items.forEach(function (item) {
+      if (item.hash === location.hash) {
+        item.setAttribute('aria-current', 'true');
+        text = item.dataset.status;
+      } else {
+        item.removeAttribute('aria-current');
+      }
     });
-  });
+    // Only write on change: the status bar is a live region and would be read aloud again.
+    if (status.textContent !== text) status.textContent = text;
+  }
+  window.addEventListener('hashchange', sync);
+  sync();
 })();

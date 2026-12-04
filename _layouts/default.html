@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ site.title }} | {{ site.description }}</title>
-<meta name="description" content="{{ site.description }}">
+<title>{{ site.title | escape }} | {{ site.description | escape }}</title>
+<meta name="description" content="{{ site.description | escape }}">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>
 <body>
@@ -12,7 +12,7 @@
 <main class="window raised">
 
   <div class="title-bar">
-    <h1 class="title-bar__text">{{ site.title }}</h1>
+    <h1 class="title-bar__text">{{ site.title | escape }}</h1>
     <div class="title-bar__controls" aria-hidden="true">
       <span class="caption-glyph caption-glyph--min raised"></span>
       <span class="caption-glyph caption-glyph--max raised"></span>
@@ -34,8 +34,8 @@
 
   <div class="status-bar">
     <div class="status-cell status-cell--grow" id="status" aria-live="polite">Ready</div>
-    <div class="status-cell">{{ site.data.site.location }}</div>
-    <div class="status-cell">{{ site.data.site.stack }}</div>
+    <div class="status-cell">{{ site.data.site.location | escape }}</div>
+    <div class="status-cell">{{ site.data.site.stack | escape }}</div>
   </div>
 
 </main>
