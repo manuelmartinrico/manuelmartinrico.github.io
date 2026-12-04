@@ -36,12 +36,18 @@ views:
     boxes:
       - title: "Things I've built or led"
         rows:
-          - name: "Payments"
-            text: "Affirm, partial payments and saved cards with Adyen, in the booking engine."
-          - name: "Referral platform"
-            text: "Pays real commissions, with a ledger, automatic reversals and hourly reconciliation."
-          - name: "Rates and inventory"
-            text: "The pipeline that cut writes to the legacy API by 91%."
+          - name: "Palace Ambassador"
+            title: "Referral program with real-money commissions"
+            text: "Commissions cross two systems with no shared transaction, so the design goal was that none is lost and none is paid twice. Event-driven .NET services with a ledger that reports a commission only once the money is certain, reverses it on cancellation and reconciles hourly. Live with 100+ ambassadors; I wrote the RFC and 9 of the 10 ADRs."
+          - name: "ARI Push"
+            title: "Real-time rates, inventory and restrictions pipeline"
+            text: "Three .NET services on AWS replaced the legacy path for 18 hotels, with 91% fewer writes to the legacy API and database peak capacity cut in half. A one-week parallel run, then a hotel-by-hotel rollout with instant rollback."
+          - name: "GDS"
+            title: "Hotel quoting and distribution platform"
+            text: "Splits quoting out of a legacy monolith into a catalog service, a rules engine and an orchestrator that seals each price in an encrypted, time-limited token. I lead the build and record the key decisions as ADRs."
+          - name: "Direct Booking Engine"
+            title: "Platform modernization"
+            text: "The platform behind four hotel brands across 24 sites, modernized without stopping sales: React to Vue 3, four services ported to .NET 10 with 100% response parity, and Affirm, partial payments and saved cards with Adyen shipped. On Black Friday 2026 it handled 5x normal quote traffic."
   - id: skills
     menu: "Skills"
     boxes:

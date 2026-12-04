@@ -36,12 +36,18 @@ views:
     boxes:
       - title: "Cosas que he construido o liderado"
         rows:
-          - name: "Pagos"
-            text: "Affirm, pagos parciales y tarjetas guardadas con Adyen, en el motor de reservas."
-          - name: "Plataforma de referidos"
-            text: "Paga comisiones reales, con ledger, reversos automáticos y conciliación cada hora."
-          - name: "Tarifas e inventario"
-            text: "El pipeline que redujo en un 91% las escrituras a la API heredada."
+          - name: "Palace Ambassador"
+            title: "Programa de referidos con comisiones en dinero real"
+            text: "Las comisiones cruzan dos sistemas sin una transacción compartida, así que el objetivo de diseño fue que ninguna se pierda y ninguna se pague dos veces. Servicios .NET orientados a eventos con un ledger que reporta una comisión solo cuando el dinero es seguro, la revierte si hay cancelación y concilia cada hora. En producción con más de 100 embajadores; escribí el RFC y 9 de los 10 ADRs."
+          - name: "ARI Push"
+            title: "Pipeline en tiempo real de tarifas, inventario y restricciones"
+            text: "Tres servicios .NET en AWS reemplazaron la ruta heredada en 18 hoteles, con un 91% menos de escrituras a la API heredada y la mitad de capacidad pico en la base de datos. Una semana de ejecución en paralelo y después un despliegue hotel por hotel con rollback inmediato."
+          - name: "GDS"
+            title: "Plataforma de cotización y distribución hotelera"
+            text: "Separa la cotización de un monolito heredado en un servicio de catálogo, un motor de reglas y un orquestador que sella cada precio en un token cifrado y con caducidad. Lidero su construcción y registro las decisiones clave como ADRs."
+          - name: "Direct Booking Engine"
+            title: "Modernización de la plataforma"
+            text: "La plataforma detrás de cuatro marcas hoteleras en 24 sitios, modernizada sin detener las ventas: de React a Vue 3, cuatro servicios portados a .NET 10 con 100% de paridad en las respuestas, y Affirm, pagos parciales y tarjetas guardadas con Adyen en producción. En el Black Friday de 2026 soportó 5 veces el tráfico normal de cotizaciones."
   - id: skills
     menu: "Habilidades"
     boxes:
