@@ -56,6 +56,7 @@ _sass/
   _molecules.scss        title bar, menu bar, group box, view, list view, button row, status bar
   _organisms.scss        the window
 assets/
+  favicon.svg            the tab icon: the window at 16 px
   css/main.scss          imports the five partials, in that order
   js/menu.js             keeps the menu and the status bar in step with the address
 ```
@@ -73,7 +74,7 @@ The styles are split by level, and each level only builds on the ones before it.
 | Molecules | Groups of atoms with one job, such as the title bar or the group box. |
 | Organism | The window that holds them all. |
 
-Changing a token repaints the whole site. No colour is written outside `_tokens.scss`.
+Changing a token repaints the whole site. No colour is written outside `_tokens.scss`, except in the favicon, which cannot read them.
 
 The HTML follows the same idea only where it removes repetition: the button, the menu entry and the list row are includes; the rest is written directly in the layout and the page.
 
