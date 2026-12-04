@@ -1,2 +1,5 @@
 title: Manuel Martin Rico
 description: Payments and booking platforms in .NET
+exclude:
+  - CLAUDE_CODE_BRIEF.md
+  - window-reference.html

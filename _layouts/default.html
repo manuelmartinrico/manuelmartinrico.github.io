@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }} | {{ site.description }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+
+<main class="window raised">
+
+  <div class="title-bar">
+    <h1 class="title-bar__text">{{ site.title }}</h1>
+    <div class="title-bar__controls" aria-hidden="true">
+      <span class="caption-glyph caption-glyph--min raised"></span>
+      <span class="caption-glyph caption-glyph--max raised"></span>
+      <span class="caption-glyph raised"><svg width="9" height="9" viewBox="0 0 9 9"><path d="M1 1 L8 8 M8 1 L1 8" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></span>
+    </div>
+  </div>
+
+  {% assign work_status = "Work: " | append: site.data.work.size | append: " object(s)" -%}
+  {% assign contact_status = "Contact: " | append: site.data.site.contact.size | append: " ways to reach me" -%}
+  <nav class="menu-bar" aria-label="Sections">
+    {% include atoms/menu-item.html label="About" status="About selected" %}
+    {% include atoms/menu-item.html label="Work" status=work_status %}
+    {% include atoms/menu-item.html label="Contact" status=contact_status %}
+  </nav>
+
+  <div class="window__body">
+{{ content }}
+  </div>
+
+  <div class="status-bar">
+    <div class="status-cell status-cell--grow" id="status" aria-live="polite">Ready</div>
+    <div class="status-cell">{{ site.data.site.location }}</div>
+    <div class="status-cell">{{ site.data.site.stack }}</div>
+  </div>
+
+</main>
+
+<script src="{{ '/assets/js/menu.js' | relative_url }}"></script>
+</body>
+</html>

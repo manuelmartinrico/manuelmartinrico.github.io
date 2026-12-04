@@ -1,0 +1,63 @@
+/* ---------- Atoms ---------- */
+/* Surfaces: the two bevels everything else is built from */
+.raised {
+  background: var(--face);
+  border: 2px solid;
+  border-color: var(--highlight) var(--dark) var(--dark) var(--highlight);
+  box-shadow: inset -1px -1px 0 var(--shadow), inset 1px 1px 0 var(--light);
+}
+.sunken {
+  background: var(--field);
+  border: 2px solid;
+  border-color: var(--shadow) var(--highlight) var(--highlight) var(--shadow);
+  box-shadow: inset 1px 1px 0 var(--dark);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--target);
+  min-width: 110px;
+  padding: 0 18px;
+  color: var(--text);
+  text-decoration: none;
+}
+.button--default { outline: 1px solid var(--text); }
+.button:active {
+  border-color: var(--dark) var(--highlight) var(--highlight) var(--dark);
+  box-shadow: inset 1px 1px 0 var(--shadow);
+}
+
+.caption-glyph {
+  width: 20px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-width: 1px;
+  box-shadow: none;
+  color: var(--text); /* the close glyph is drawn in currentColor; the title bar text is white */
+}
+.caption-glyph--min { align-items: flex-end; padding-bottom: 3px; }
+.caption-glyph--min::before { content: ""; width: 8px; height: 2px; background: var(--text); }
+.caption-glyph--max::before { content: ""; width: 9px; height: 8px; border: 1px solid var(--text); border-top-width: 2px; }
+
+.menu-item {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target);
+  padding: 0 12px;
+  color: var(--text);
+  text-decoration: none;
+}
+.menu-item:hover,
+.menu-item:focus-visible,
+.menu-item[aria-current="true"] { background: var(--select); color: var(--select-text); }
+
+.status-cell {
+  padding: 3px 8px;
+  border: 1px solid;
+  border-color: var(--shadow) var(--highlight) var(--highlight) var(--shadow);
+}
+.status-cell--grow { flex: 1 1 160px; }

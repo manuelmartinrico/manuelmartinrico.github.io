@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<section class="group-box" id="about">
+  <h2 class="group-box__legend">About</h2>
+  <p>Hi, I'm Manuel. I lead the team behind direct booking and distribution for four hotel brands at The Palace Company, and I still write backend code in C# and .NET.</p>
+</section>
+
+<section class="group-box" id="work">
+  <h2 class="group-box__legend">Things I've built or led</h2>
+  <ul class="list-view sunken">
+    {% for item in site.data.work %}{% include molecules/list-row.html name=item.name text=item.text %}{% endfor %}
+  </ul>
+</section>
+
+<section class="group-box" id="focus">
+  <h2 class="group-box__legend">Focus</h2>
+  <p>Payment systems in .NET.</p>
+</section>
+
+<div class="button-row" id="contact">
+  {% for link in site.data.site.contact %}{% include atoms/button.html label=link.label href=link.href default=link.default %}{% endfor %}
+</div>

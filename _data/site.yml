@@ -1,0 +1,10 @@
+location: Mérida, Yucatán, Mexico
+stack: "C# and .NET"
+contact:
+  - label: GitHub
+    href: https://github.com/manuelmartinrico
+    default: true
+  - label: LinkedIn
+    href: https://www.linkedin.com/in/manuelmartinrico/
+  - label: Email
+    href: mailto:ManuelRico98@outlook.es

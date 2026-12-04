@@ -1,0 +1,6 @@
+- name: Payments
+  text: Affirm, partial payments and saved cards with Adyen, in the booking engine.
+- name: Referral platform
+  text: Pays real commissions, with a ledger, automatic reversals and hourly reconciliation.
+- name: Rates and inventory
+  text: The pipeline that cut writes to the legacy API by 91%.
