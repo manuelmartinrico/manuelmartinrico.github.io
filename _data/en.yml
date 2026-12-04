@@ -1,0 +1,70 @@
+description: "Payments and booking platforms in .NET"
+location: "Mérida, Yucatán, Mexico"
+objects: "object(s)"
+sections: "Sections"
+other:
+  label: "Español"
+  lang: es
+  href: /es/
+views:
+  - id: about
+    menu: "About"
+    boxes:
+      - title: "About"
+        text: "Hi, I'm Manuel. Senior .NET backend engineer and tech lead with 7+ years building transactional systems on AWS and Azure. I lead the team behind direct booking and distribution for four hotel brands at The Palace Company, and I still write backend code in C# and .NET."
+      - title: "Focus"
+        text: "Payment and booking platforms: event-driven services, idempotency, ledgers and reconciliation."
+  - id: experience
+    menu: "Experience"
+    boxes:
+      - title: "Experience"
+        rows:
+          - name: "2026 – Present"
+            title: "Technical Lead, Direct Booking & Distribution · The Palace Company"
+            text: "I lead the engineers who own direct sales and distribution: payments, referral commissions, rates and inventory, and the modernization of the booking platform."
+          - name: "2024 – 2026"
+            title: "Senior Software Engineer · Unosquare"
+            text: "Built the company-wide one-on-one platform end to end with .NET, Azure and React."
+          - name: "2022 – 2024"
+            title: "Software Engineer · Launch Consulting Group"
+            text: "Automated Azure infrastructure with Bicep and built React SPAs and .NET Core APIs."
+          - name: "2019 – 2022"
+            title: "Junior Software Engineer · Walook"
+            text: "Built .NET applications and real-time APIs for manufacturing and delivery operations, and migrated services from .NET Framework to .NET Core."
+  - id: work
+    menu: "Work"
+    boxes:
+      - title: "Things I've built or led"
+        rows:
+          - name: "Payments"
+            text: "Affirm, partial payments and saved cards with Adyen, in the booking engine."
+          - name: "Referral platform"
+            text: "Pays real commissions, with a ledger, automatic reversals and hourly reconciliation."
+          - name: "Rates and inventory"
+            text: "The pipeline that cut writes to the legacy API by 91%."
+  - id: skills
+    menu: "Skills"
+    boxes:
+      - title: "Skills"
+        rows:
+          - name: "Languages and frameworks"
+            text: "C#, .NET 10, ASP.NET Core, TypeScript/Node.js, Python, React, Vue 3"
+          - name: "Cloud and data"
+            text: "AWS (ECS, Lambda, SQS, SNS, DynamoDB, Aurora, S3), Azure (Web Apps, Entra ID, Azure DevOps), MySQL, SQL Server, Redis"
+          - name: "Practices"
+            text: "Event-driven architecture, microservices, payment integrations (Adyen, Affirm), observability (Datadog), infrastructure as code (Terraform, Bicep), CI/CD, ADRs and RFCs"
+  - id: education
+    menu: "Education"
+    boxes:
+      - title: "Education and certifications"
+        rows:
+          - name: "2017 – 2022"
+            text: "B.Eng., Computer Software Engineering · Universidad Autónoma de Yucatán"
+          - name: "2026"
+            text: "Advanced Specialization in AI & Machine Learning · Tecnológico de Monterrey"
+          - name: "2025"
+            text: "iSAQB CPSA-F"
+          - name: "2024"
+            text: "Microsoft Certified: Azure Fundamentals"
+          - name: "Languages"
+            text: "Spanish (native), English (C1)"

@@ -1,10 +1,13 @@
+{% assign t = site.data[page.lang] -%}
 <!doctype html>
-<html lang="en">
+<html lang="{{ page.lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ site.title | escape }} | {{ site.description | escape }}</title>
-<meta name="description" content="{{ site.description | escape }}">
+<title>{{ site.title | escape }} | {{ t.description | escape }}</title>
+<meta name="description" content="{{ t.description | escape }}">
+<link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="{{ t.other.lang }}" href="{{ t.other.href | absolute_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 </head>
 <body>
@@ -20,12 +23,15 @@
     </div>
   </div>
 
-  {% assign work_status = "Work: " | append: site.data.work.size | append: " object(s)" -%}
-  {% assign contact_status = "Contact: " | append: site.data.site.contact.size | append: " ways to reach me" -%}
-  <nav class="menu-bar" aria-label="Sections">
-    {% include atoms/menu-item.html label="About" status="About selected" %}
-    {% include atoms/menu-item.html label="Work" status=work_status %}
-    {% include atoms/menu-item.html label="Contact" status=contact_status %}
+  <nav class="menu-bar" aria-label="{{ t.sections | escape }}">
+    {% for view in t.views -%}
+    {% assign count = 0 -%}
+    {% for box in view.boxes %}{% if box.rows %}{% assign count = count | plus: box.rows.size %}{% endif %}{% endfor -%}
+    {% assign status = view.menu -%}
+    {% if count > 0 %}{% assign status = view.menu | append: ": " | append: count | append: " " | append: t.objects %}{% endif -%}
+    {% include atoms/menu-item.html id=view.id label=view.menu status=status %}
+    {% endfor -%}
+    <a class="menu-item menu-item--end" href="{{ t.other.href | relative_url }}" lang="{{ t.other.lang }}" hreflang="{{ t.other.lang }}">{{ t.other.label | escape }}</a>
   </nav>
 
   <div class="window__body">
@@ -34,7 +40,7 @@
 
   <div class="status-bar">
     <div class="status-cell status-cell--grow" id="status" aria-live="polite">Ready</div>
-    <div class="status-cell">{{ site.data.site.location | escape }}</div>
+    <div class="status-cell">{{ t.location | escape }}</div>
     <div class="status-cell">{{ site.data.site.stack | escape }}</div>
   </div>
 

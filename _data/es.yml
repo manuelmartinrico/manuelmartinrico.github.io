@@ -1,0 +1,70 @@
+description: "Plataformas de pagos y reservas en .NET"
+location: "Mérida, Yucatán, México"
+objects: "objeto(s)"
+sections: "Secciones"
+other:
+  label: "English"
+  lang: en
+  href: /
+views:
+  - id: about
+    menu: "Acerca de"
+    boxes:
+      - title: "Acerca de"
+        text: "Hola, soy Manuel. Ingeniero backend sénior en .NET y líder técnico, con más de 7 años construyendo sistemas transaccionales en AWS y Azure. Lidero el equipo responsable de la reserva directa y la distribución de cuatro marcas hoteleras en The Palace Company, y sigo escribiendo código backend en C# y .NET."
+      - title: "Especialidad"
+        text: "Plataformas de pagos y reservas: servicios orientados a eventos, idempotencia, ledgers y conciliación."
+  - id: experience
+    menu: "Experiencia"
+    boxes:
+      - title: "Experiencia"
+        rows:
+          - name: "2026 – Actualidad"
+            title: "Technical Lead, Direct Booking & Distribution · The Palace Company"
+            text: "Lidero a los ingenieros responsables de la venta directa y la distribución: pagos, comisiones por referidos, tarifas e inventario, y la modernización de la plataforma de reservas."
+          - name: "2024 – 2026"
+            title: "Senior Software Engineer · Unosquare"
+            text: "Construí de principio a fin la plataforma de reuniones uno a uno de toda la empresa, con .NET, Azure y React."
+          - name: "2022 – 2024"
+            title: "Software Engineer · Launch Consulting Group"
+            text: "Automaticé la infraestructura de Azure con Bicep y construí SPAs en React y APIs en .NET Core."
+          - name: "2019 – 2022"
+            title: "Junior Software Engineer · Walook"
+            text: "Construí aplicaciones .NET y APIs en tiempo real para operaciones de manufactura y reparto, y migré servicios de .NET Framework a .NET Core."
+  - id: work
+    menu: "Trabajo"
+    boxes:
+      - title: "Cosas que he construido o liderado"
+        rows:
+          - name: "Pagos"
+            text: "Affirm, pagos parciales y tarjetas guardadas con Adyen, en el motor de reservas."
+          - name: "Plataforma de referidos"
+            text: "Paga comisiones reales, con ledger, reversos automáticos y conciliación cada hora."
+          - name: "Tarifas e inventario"
+            text: "El pipeline que redujo en un 91% las escrituras a la API heredada."
+  - id: skills
+    menu: "Habilidades"
+    boxes:
+      - title: "Habilidades"
+        rows:
+          - name: "Lenguajes y frameworks"
+            text: "C#, .NET 10, ASP.NET Core, TypeScript/Node.js, Python, React, Vue 3"
+          - name: "Nube y datos"
+            text: "AWS (ECS, Lambda, SQS, SNS, DynamoDB, Aurora, S3), Azure (Web Apps, Entra ID, Azure DevOps), MySQL, SQL Server, Redis"
+          - name: "Prácticas"
+            text: "Arquitectura orientada a eventos, microservicios, integraciones de pago (Adyen, Affirm), observabilidad (Datadog), infraestructura como código (Terraform, Bicep), CI/CD, ADRs y RFCs"
+  - id: education
+    menu: "Formación"
+    boxes:
+      - title: "Formación y certificaciones"
+        rows:
+          - name: "2017 – 2022"
+            text: "Ingeniería de Software · Universidad Autónoma de Yucatán"
+          - name: "2026"
+            text: "Especialización Avanzada en IA y Machine Learning · Tecnológico de Monterrey"
+          - name: "2025"
+            text: "iSAQB CPSA-F"
+          - name: "2024"
+            text: "Microsoft Certified: Azure Fundamentals"
+          - name: "Idiomas"
+            text: "Español (nativo), inglés (C1)"

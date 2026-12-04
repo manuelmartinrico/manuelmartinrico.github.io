@@ -56,6 +56,7 @@
 .menu-item[aria-current="true"] { background: var(--select); color: var(--select-text); }
 /* The base focus ring is black, which disappears on the selection colour. */
 .menu-item:focus-visible { outline-color: var(--select-text); }
+.menu-item--end { margin-left: auto; }
 
 .status-cell {
   padding: 3px 8px;

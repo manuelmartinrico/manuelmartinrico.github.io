@@ -1,0 +1,21 @@
+{% assign t = site.data[page.lang] -%}
+{% for view in t.views %}
+<section class="view" id="{{ view.id | escape }}">
+  {% for box in view.boxes %}
+  <div class="group-box">
+    <h2 class="group-box__legend">{{ box.title | escape }}</h2>
+    {% if box.rows %}
+    <ul class="list-view sunken">
+      {% for row in box.rows %}{% include molecules/list-row.html name=row.name title=row.title text=row.text %}{% endfor %}
+    </ul>
+    {% else %}
+    <p>{{ box.text | escape }}</p>
+    {% endif %}
+  </div>
+  {% endfor %}
+</section>
+{% endfor %}
+
+<div class="button-row">
+  {% for link in site.data.site.contact %}{% include atoms/button.html label=link.label href=link.href default=link.default %}{% endfor %}
+</div>

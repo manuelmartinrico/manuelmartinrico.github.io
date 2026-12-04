@@ -18,7 +18,6 @@
   padding: 20px 14px 14px;
   border: 1px solid var(--shadow);
   box-shadow: 1px 1px 0 var(--highlight), inset 1px 1px 0 var(--highlight);
-  outline-offset: 4px;
 }
 .group-box__legend {
   position: absolute;
@@ -31,15 +30,24 @@
   font-weight: 400;
   line-height: 1.4;
 }
-:target { outline: 1px dotted var(--text); }
-:target > .group-box__legend { background: var(--select); color: var(--select-text); }
+
+/* A view is one screen of the window. The large scroll margin keeps the page at the top
+   when the address jumps to a view; without it the title bar would scroll out of sight. */
+.view { display: flex; flex-direction: column; gap: 22px; scroll-margin-top: 100vh; }
+/* On screen, hide every view but the one in the address, or but the first when there is none.
+   Both selectors need :has(), so a browser without it drops the rule and shows all the views. */
+@media screen {
+  .window__body:has(.view:target) > .view:not(:target),
+  .window__body:not(:has(.view:target)) > .view:not(:first-child) { display: none; }
+}
 
 .list-view { list-style: none; margin: 0; padding: 0; }
 .list-row { display: flex; flex-wrap: wrap; gap: 2px 16px; padding: 10px 12px; border-bottom: 1px solid var(--light); }
 .list-row:last-child { border-bottom: 0; }
 .list-row__name { flex: 0 0 190px; font-weight: 700; }
 .list-row__text { flex: 1 1 260px; min-width: 0; }
+.list-row__title { display: block; }
 
-.button-row { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; outline-offset: 4px; }
+.button-row { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
 
 .status-bar { display: flex; flex-wrap: wrap; gap: 2px; padding-top: 2px; font-size: var(--size-small); }
